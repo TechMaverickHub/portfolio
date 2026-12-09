@@ -84,9 +84,11 @@
 	
 
 	var carousel = function() {
+		// Loop/autoplay only with several slides; with one slide Owl clones it (duplicate hero text for screen readers and crawlers)
+		var multipleSlides = $('.home-slider .slider-item').length > 1;
 		$('.home-slider').owlCarousel({
-	    loop:true,
-	    autoplay: true,
+	    loop: multipleSlides,
+	    autoplay: multipleSlides,
 	    margin:0,
 	    animateOut: 'fadeOut',
 	    animateIn: 'fadeIn',

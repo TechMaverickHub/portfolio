@@ -2,9 +2,11 @@
 <html lang="en">
 
 <head>
-  <title>Abhiroop Bhattacharyya Portfolio </title>
+  <title>Abhiroop Bhattacharyya | AI Engineer (RAG, LLM Systems, Python Backend)</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description"
+    content="Abhiroop Bhattacharyya, AI Engineer with 3+ years of Python backend experience. Builds RAG pipelines, semantic search and LLM-backed APIs with Django, FastAPI, pgvector and FAISS.">
 
   <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
 
@@ -13,7 +15,7 @@
 
   <link rel="stylesheet" href="css/owl.carousel.min.css">
   <link rel="stylesheet" href="css/owl.theme.default.min.css">
-  <link rel="stylesheet" href="css/magnific-popup.css">–
+  <link rel="stylesheet" href="css/magnific-popup.css">
 
   <link rel="stylesheet" href="css/aos.css">
 
@@ -113,91 +115,6 @@
     }
 
 
-    .skill-mf .progress {
-      /* background-color: #cde1f8; */
-      margin: .5rem 0 1.2rem 0;
-      border-radius: 0;
-      height: .7rem;
-      position: relative;
-      background-color: #e0e0e0;
-      /* Background color for the progress container */
-      overflow: hidden;
-
-    }
-
-    .skill-mf .progress .progress-bar {
-      height: .7rem;
-      background-color: #ffbd39;
-      width: 0;
-
-    }
-
-
-    /* Animation styles */
-    #typing-animation {
-      position: relative;
-      font-size: 30px;
-      font-weight: bold;
-      color: rgb(255, 255, 255);
-      overflow: hidden;
-      white-space: nowrap;
-      animation: typing 3s steps(20, end) infinite;
-    }
-
-    #typing-animation:before {
-      content: "";
-      /* position: absolute; */
-      top: 0;
-      left: 0;
-      width: 0;
-      height: 100%;
-      background-color: #ccc;
-      animation: typing-cursor 0.5s ease-in-out infinite;
-    }
-
-    @keyframes typing {
-      from {
-        width: 0;
-      }
-
-      to {
-        width: 100%;
-      }
-    }
-
-
-    @keyframes typing-cursor {
-      from {
-        width: 5px;
-      }
-
-      to {
-        width: 0;
-      }
-    }
-
-    @keyframes slide {
-      from {
-        width: 0;
-      }
-
-      to {
-        width: 100;
-      }
-    }
-
-
-    /* @keyframes slide{
-    from{
-	
-        transform: translateX(-100vw);
-        opacity: 5;
-    }to{
-        transform: translateX(0);
-        opacity: 5;
-    }
-  } */
-
     /* project image zoom effect */
 
     .zoom-effect {
@@ -207,6 +124,102 @@
 
     .zoom-effect:hover {
       transform: scale(1.1);
+    }
+
+    /* Hero: static role line + mobile layout (photo stacks above text instead of covering it) */
+    .hero-role {
+      color: #fff !important;
+      font-size: 20px !important;
+      line-height: 1.5;
+      max-width: 560px;
+    }
+
+    .hero-links a {
+      color: #ffbd39;
+      margin-right: 14px;
+      font-weight: 500;
+    }
+
+    @media (max-width: 991.98px) {
+      .owl-carousel.home-slider .slider-item .slider-text {
+        height: auto !important;
+        flex-direction: column;
+        padding: 110px 0 40px;
+        text-align: center;
+      }
+
+      .owl-carousel.home-slider .slider-item .slider-text .one-third {
+        order: -1 !important;
+        width: 200px !important;
+        height: 200px !important;
+        border-radius: 50%;
+        background-size: cover;
+        background-position: top center;
+        margin: 0 auto;
+      }
+
+      .owl-carousel.home-slider .slider-item .slider-text .one-third .overlay {
+        opacity: 0 !important;
+      }
+
+      .owl-carousel.home-slider .slider-item .slider-text .one-forth {
+        position: relative !important;
+        padding: 1.5em 1em 0 !important;
+      }
+
+      .owl-carousel.home-slider .slider-item .slider-text h1 {
+        font-size: 36px;
+      }
+
+      .hero-role {
+        font-size: 17px !important;
+        margin: 0 auto 1.5rem;
+      }
+    }
+
+    /* Skills: grouped tags instead of self-rated percentage bars */
+    .skill-groups {
+      max-width: 1100px;
+      margin: 2rem auto 0;
+      padding: 0 15px 3rem;
+    }
+
+    .skill-group h3 {
+      color: #ffbd39;
+      font-size: 16px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: .75rem;
+    }
+
+    .skill-tag {
+      display: inline-block;
+      border: 1px solid rgba(255, 255, 255, .25);
+      color: #fff;
+      padding: 4px 12px;
+      margin: 0 6px 8px 0;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    /* Project cards: always-visible title and stack line (hover-only titles never appear on touch screens) */
+    .blog-entry .text h3.heading a {
+      color: #fff;
+    }
+
+    .blog-entry .text .project-tagline {
+      color: #ffbd39;
+      font-size: 14px;
+      margin-bottom: .5rem;
+    }
+
+    .blog-entry .text .project-stack {
+      font-size: 13px;
+      opacity: .8;
+    }
+
+    .blog-entry .text .project-links a {
+      margin-right: 8px;
     }
 
     /* X logo SVG styling for social icons */
@@ -233,7 +246,7 @@
 
   <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
     <div class="container">
-      <a class="navbar-brand" href="index.html">Portfolio</a>
+      <a class="navbar-brand" href="index.html">Abhiroop B.</a>
       <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
         data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="oi oi-menu"></span> Menu
@@ -264,52 +277,20 @@
             <div class="one-forth d-flex  align-items-center ftco-animate"
               data-scrollax=" properties: { translateY: '70%' }">
               <div class="text">
-                <span class="subheading">Hello!</span>
-                <h1 class="mb-4 mt-3">I'm <span>Abhiroop Bhattacharyya</span></h1>
+                <span class="subheading">AI Engineer &middot; RAG &amp; LLM Systems</span>
+                <h1 class="mb-3 mt-3">I'm <span>Abhiroop Bhattacharyya</span></h1>
+                <p class="hero-role mb-4">I build retrieval pipelines, semantic search and LLM-backed APIs, on top of
+                  3+ years of production backend engineering in Python, Django REST Framework, FastAPI and PostgreSQL.</p>
 
-                <!-- Element to contain animated typing -->
-                <span id="typing-animation"></span>
-
-                <script>
-
-                  // Initialize the typing animation
-                  const typingAnimationElement = document.getElementById('typing-animation');
-
-                  // Create an array of typing text
-                  const typingTexts = [
-                    'Backend Engineer | Data & AI Practitioner',
-                  ];
-
-                  // Create a function to display the typing animation for a given text
-                  function playTypingAnimation(text) {
-                    // Loop through each character and add it to the element
-                    for (let i = 0; i < text.length; i++) {
-                      setTimeout(() => {
-                        typingAnimationElement.textContent += text[i];
-                      }, i * 200); // Increase the delay to slow down the typing animation
-                    }
-
-                    // Once the animation is complete, reset the text and start over
-                    setTimeout(() => {
-                      typingAnimationElement.textContent = '';
-                      playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-                    }, text.length * 200);
-                  }
-
-                  // Start the typing animation loop
-                  playTypingAnimation(typingTexts[0]);
-
-                </script>
-
-                <br>
-                <br>
-
-                <p><a href="https://www.linkedin.com/in/abhiroop-bhattacharyya-b3761414b/"
-                    class="btn btn-primary py-3 px-4">LinkedIn</a>
-                  <a href="https://github.com/TechMaverickHub" class="btn btn-white btn-outline-white py-3 px-4">My
-                    works</a>
-                  <a href="https://x.com/TechMavAbhiroop" class="btn btn-white btn-outline-white py-3 px-4"
-                    target="_blank">X</a>
+                <p><a href="#project-section" class="btn btn-primary py-3 px-4">View AI Projects</a>
+                  <a href="#" data-resume-link class="btn btn-white btn-outline-white py-3 px-4"
+                    target="_blank" rel="noopener">Resume (PDF)</a>
+                </p>
+                <p class="hero-links mt-3">
+                  <a href="https://github.com/TechMaverickHub" target="_blank" rel="noopener">GitHub</a>
+                  <a href="https://www.linkedin.com/in/abhiroop-bhattacharyya-b3761414b/" target="_blank"
+                    rel="noopener">LinkedIn</a>
+                  <a href="mailto:abhiroop1998.dev@gmail.com">Email</a>
                 </p>
               </div>
             </div>
@@ -332,7 +313,7 @@
                 <!-- <div class="row"> -->
                 <div class="md-5 p-5">
                   <div class="about-img">
-                    <img src="images/k32.png" class="img-fluid rounded b-shadow-a" alt="">
+                    <img src="images/k32.png" class="img-fluid rounded b-shadow-a" alt="Portrait of Abhiroop Bhattacharyya">
                   </div>
                   <!-- </div> -->
                   <!-- Details next to profile image -->
@@ -358,21 +339,19 @@
                 <h1 class="big">About</h1>
                 <h2 class="mb-4">About Me</h2>
 
-                <p> I'm Abhiroop, a backend developer turned aspiring AI engineer who thrives at the intersection of
-                  scalable systems and intelligent models. With 3+ years of experience building production-grade APIs in
-                  Python/Django rest Framework
-                  and an M.Tech in Data Science, I specialize in turning raw data into deployable, real-world solutions.
-                  From credit risk prediction apps to customer segmentation engines, I love engineering ideas into
-                  products that actually make an impact. Currently, I'm diving deep into Generative AI, exploring how
-                  cutting-edge models can reshape the way we build software. My goal? To bridge backend mastery with AI
-                  innovation — and craft systems that are not just smart, but unforgettable.
-                </p>
+                <p>I'm a backend engineer with 3+ years of building production APIs in Python, Django REST Framework and
+                  PostgreSQL, now focused on applied AI: retrieval, semantic search and LLM-backed services.</p>
+                <p>At Divergenic Tech Solutions I designed a RAG-based job recommendation system using semantic
+                  embeddings and a FAISS + metadata-filtering hybrid search, alongside core backend work: RBAC for
+                  multi-tenant access, migrating legacy Node.js APIs to Django REST, and query and index optimization.</p>
+                <p>My M.Tech in Data Science (IIIT Vadodara) gives me the modeling foundation. My backend background is
+                  what makes LLM features shippable: clean API contracts, access control and predictable performance.</p>
                 <div class="mt-4 mb-4">
                   <p><a href="https://www.loom.com/share/9295d909aa834a579ec7b1e5ccce5317"
                       class="btn btn-primary py-3 px-4" target="_blank">🎥 Watch My Introduction Video</a></p>
                 </div>
                 <ul class="about-info mt-4 px-md-0 px-2">
-                  <li class="d-flex"><span>Domain:</span></span> <span>Data Science &amp; Backend Engineering</span>
+                  <li class="d-flex"><span>Domain:</span></span> <span>Applied AI (RAG, LLM systems) &amp; Backend Engineering</span>
                   </li>
                   <li class="d-flex"><span>Education:</span> <span> <span>M.Tech in Data Science; B.Tech in Computer
                         Science</span></li>
@@ -402,64 +381,31 @@
 
     <h1 class="text-s text-center">Skills</h1>
 
-    <div class="row">
-
-      <div class="skill-mf m-5 p-5 col-5">
-
-        <span class="pull-left">LLMs</span> <span class="pull-right">85%</span>
-        <div class="progress" data-progress="85" data-duration="1s">
-          <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0"
-            aria-valuemax="100"></div>
-        </div>
-
-        <span class="pull-left">Retrieval-Augmented Generation (RAG)</span> <span class="pull-right">80%</span>
-        <div class="progress" data-progress="80" data-duration="1s">
-          <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0"
-            aria-valuemax="100"></div>
-        </div>
-
-        <span class="pull-left">Hugging Face Transformers</span> <span class="pull-right">70%</span>
-        <div class="progress" data-progress="70" data-duration="1s">
-          <div class="progress-bar" role="progressbar" style="width: 70%;" aria-valuenow="70" aria-valuemin="0"
-            aria-valuemax="100"></div>
-        </div>
-
-        <span class="pull-left">Scikit-learn</span> <span class="pull-right">85%</span>
-        <div class="progress" data-progress="85" data-duration="1s">
-          <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0"
-            aria-valuemax="100"></div>
-        </div>
-
+    <div class="row skill-groups">
+      <div class="col-md-6 col-lg-4 skill-group mb-4">
+        <h3>LLM &amp; GenAI</h3>
+        <div><span class="skill-tag">RAG</span><span class="skill-tag">LangChain</span><span class="skill-tag">Llama 3.x (Groq)</span><span class="skill-tag">Hugging Face</span><span class="skill-tag">SentenceTransformers</span><span class="skill-tag">MCP tool calling</span></div>
       </div>
-
-      <div class="skill-mf m-5 col-5 p-5" style="width: 30px;">
-
-        <span class="pull-left">Python</span> <span class="pull-right">90%</span>
-        <div class="progress" data-progress="90" data-duration="1s">
-          <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0"
-            aria-valuemax="100"></div>
-        </div>
-
-        <span class="pull-left">Django Rest Framework</span> <span class="pull-right">90%</span>
-        <div class="progress" data-progress="90" data-duration="1s">
-          <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0"
-            aria-valuemax="100"></div>
-        </div>
-
-        <span class="pull-left">Software Development</span> <span class="pull-right">90%</span>
-        <div class="progress" data-progress="90" data-duration="1s">
-          <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0"
-            aria-valuemax="100"></div>
-        </div>
-
-        <span class="pull-left">PostgreSQL</span> <span class="pull-right">90%</span>
-        <div class="progress" data-progress="90" data-duration="1s">
-          <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0"
-            aria-valuemax="100"></div>
-        </div>
-
+      <div class="col-md-6 col-lg-4 skill-group mb-4">
+        <h3>Retrieval &amp; Vector Search</h3>
+        <div><span class="skill-tag">Semantic search</span><span class="skill-tag">Hybrid search (FAISS + metadata filters)</span><span class="skill-tag">FAISS</span><span class="skill-tag">pgvector</span><span class="skill-tag">Chroma</span></div>
       </div>
-
+      <div class="col-md-6 col-lg-4 skill-group mb-4">
+        <h3>Backend &amp; APIs</h3>
+        <div><span class="skill-tag">Python</span><span class="skill-tag">Django</span><span class="skill-tag">Django REST Framework</span><span class="skill-tag">FastAPI</span><span class="skill-tag">REST API design</span><span class="skill-tag">RBAC</span><span class="skill-tag">Multi-tenant architecture</span></div>
+      </div>
+      <div class="col-md-6 col-lg-4 skill-group mb-4">
+        <h3>Data &amp; Storage</h3>
+        <div><span class="skill-tag">PostgreSQL</span><span class="skill-tag">MongoDB</span><span class="skill-tag">Supabase</span><span class="skill-tag">SQL query &amp; index optimization</span></div>
+      </div>
+      <div class="col-md-6 col-lg-4 skill-group mb-4">
+        <h3>Machine Learning</h3>
+        <div><span class="skill-tag">PyTorch</span><span class="skill-tag">TensorFlow / Keras</span><span class="skill-tag">scikit-learn</span><span class="skill-tag">XGBoost</span></div>
+      </div>
+      <div class="col-md-6 col-lg-4 skill-group mb-4">
+        <h3>Tooling &amp; Other</h3>
+        <div><span class="skill-tag">Streamlit</span><span class="skill-tag">APScheduler</span><span class="skill-tag">Java (Spring AOP)</span></div>
+      </div>
     </div>
   </section>
 
@@ -472,12 +418,11 @@
         <div class="col-md-10 heading-section text-center ftco-animate">
           <h1 class="big big-2">Resume</h1>
           <h2 class="mb-4">Resume</h2>
-          <p>From backend systems to data intelligence: Experienced in Python, Django, and SQL, now leveraging Data
-            Science and statistics to extract insights and drive strategic decisions. I bridge engineering and AI to
-            build impactful solutions.</p>
+          <p>Backend engineer moving into applied AI: production Django and FastAPI services, now with retrieval
+            and LLM systems built on top of them.</p>
         </div>
         <div class="col-md-6 text-center ftco-animate">
-          <p><a href="#" class="btn btn-primary py-4 px-5" data-resume-link>Download CV</a></p>
+          <p><a href="#" class="btn btn-primary py-4 px-5" data-resume-link target="_blank" rel="noopener">View Resume (PDF)</a></p>
         </div>
       </div>
 
@@ -494,12 +439,14 @@
             <h2>Backend Developer</h2>
             <span class="position">Divergenic Tech Solutions</span>
             <ul>
-              <li>Migrated system from Node.js to Django REST, improving API response time by 30%.</li>
-              <li>Developed backend-driven visualizations, dynamic dashboard solutions, and automated
-                workflows.</li>
-              <li>Integrated and optimized SQL/NoSQL databases, improving query performance by up to 35%.</li>
-              <li>Built visualization tools integrating MongoDB and PostgreSQL; created dynamic schema
-                functionality.</li>
+              <li>Designed and deployed a RAG-based job recommendation system using semantic embeddings, improving
+                candidate-role matching accuracy by 40%.</li>
+              <li>Built a hybrid search system (FAISS + metadata filtering) that reduced irrelevant results and
+                improved retrieval precision.</li>
+              <li>Engineered role-based access control (RBAC) and permission layers for enterprise multi-tenant usage.</li>
+              <li>Migrated legacy Node.js APIs to Django REST Framework, improving maintainability and consistency.</li>
+              <li>Built data visualization dashboards with dynamic schema creation across MongoDB and PostgreSQL, and
+                optimized queries and indexing for high-load API paths.</li>
             </ul>
           </div>
         </div>
@@ -510,9 +457,9 @@
             <h2>Backend Developer Intern</h2>
             <span class="position">Yatra</span>
             <ul>
-              <li>Developed a comprehensive logging system using Spring AOP.</li>
-              <li>Improved audit trails, performance analysis, and system monitoring.</li>
-              <li>Enhanced real-time tracking and reduced troubleshooting time by 50%</li>
+              <li>Built a centralized logging and monitoring system with Spring AOP, improving traceability across
+                distributed services.</li>
+              <li>Standardized inconsistent audit trails, reducing incident resolution time by approx. 50%.</li>
             </ul>
           </div>
         </div>
@@ -558,116 +505,112 @@
         <div class="col-md-7 heading-section text-center ftco-animate">
           <h1 class="big big-2">Projects</h1>
           <h2 class="mb-4">Projects</h2>
-          <p>Below are the sample Data Science projects on GenAI, ML & DL.</p>
+          <p>Applied AI projects first: retrieval, LLM generation and the backend services around them.
+            Every project links to its code; most have a demo video.</p>
         </div>
       </div>
 
       <div class="row d-flex">
-
         <div class="col-md-4 d-flex ftco-animate">
           <div class="blog-entry">
-            <a href="https://github.com/TechMaverickHub/AI-learning-coach-MCP" class="block-20 zoom-effect" style="background-image: url('images/AI_learning_coach_icon.jpg');">
-              <span class="project-name">AI Learning Coach</span>
+            <a href="https://github.com/TechMaverickHub/AI-learning-coach-MCP" class="block-20 zoom-effect" style="background-image: url('images/AI_learning_coach_icon.jpg');"
+              target="_blank" rel="noopener" aria-label="AI Learning Coach on GitHub">
+              <span class="link-logo">&#128279;</span>
             </a>
-            <div class="text mt-3 float-right d-block">
-              <h3 class="heading"><a href="https://github.com/TechMaverickHub/AI-learning-coach-MCP"></a></h3>
-              <p>An end-to-end AI learning assistant with document & RSS ingestion, RAG-based semantic search, and daily personalized digests. Built using Supabase pgvector, SentenceTransformers, Groq LLaMA 3.1, MCP tool execution, and a Streamlit dashboard for seamless user interaction.</p>
-              <p class="mt-3"><a href="https://www.loom.com/share/f816c0b4f6b04c6da3571fc6e1bc55ca" class="btn btn-primary py-2 px-3" target="_blank">🎥 Watch Demo Video</a></p>
+            <div class="text mt-3 d-block">
+              <h3 class="heading"><a href="https://github.com/TechMaverickHub/AI-learning-coach-MCP" target="_blank" rel="noopener">AI Learning Coach</a></h3>
+              <p class="project-tagline">RAG assistant with MCP tool calling</p>
+              <p>Ingests documents and RSS feeds, embeds them with SentenceTransformers into Supabase pgvector, and answers questions and builds daily learning digests with Llama 3.1 on Groq. Ingestion, search and digest generation are exposed as MCP tools; a Streamlit dashboard tracks progress.</p>
+              <p class="project-stack">Python &middot; Supabase pgvector &middot; SentenceTransformers &middot; Groq Llama 3.1 &middot; MCP &middot; Streamlit</p>
+              <p class="project-links mt-3"><a href="https://www.loom.com/share/f816c0b4f6b04c6da3571fc6e1bc55ca" class="btn btn-primary py-2 px-3" target="_blank" rel="noopener">Demo video</a>
+                <a href="https://github.com/TechMaverickHub/AI-learning-coach-MCP" class="btn btn-white btn-outline-white py-2 px-3" target="_blank" rel="noopener">Code</a></p>
             </div>
           </div>
-          
         </div>
-
         <div class="col-md-4 d-flex ftco-animate">
           <div class="blog-entry">
-            <a href="https://github.com/TechMaverickHub/100x-Hackathon-Backend" class="block-20 zoom-effect"
-              style="background-image: url('images/resume_logo.jpg');">
+            <a href="https://github.com/TechMaverickHub/100x-LLM-Assignment-CreatorPulse" class="block-20 zoom-effect" style="background-image: url('images/newspaper1.jpg');"
+              target="_blank" rel="noopener" aria-label="Creator Pulse on GitHub">
               <span class="link-logo">&#128279;</span>
-              <span class="project-name">PortfolioAI</span>
             </a>
-            <div class="text mt-3 float-right d-block">
-              <h3 class="heading"><a href="https://github.com/TechMaverickHub/100x-Hackathon-Backend"></a></h3>
-              <p>An AI-powered career readiness platform built with Django REST Framework. It generates portfolios,
-                ATS-ready résumés, tailored cover letters, and personalized job alerts—plus AI interview coaching and
-                skill gap analysis. Developed during the 100x GenAI Cohort Hackathon.</p>
-              <p class="mt-3"><a href="https://www.loom.com/share/41b485f30d2e404f9ce38066c6bb77c8" class="btn btn-primary py-2 px-3" target="_blank">🎥 Watch Demo Video</a></p>
+            <div class="text mt-3 d-block">
+              <h3 class="heading"><a href="https://github.com/TechMaverickHub/100x-LLM-Assignment-CreatorPulse" target="_blank" rel="noopener">Creator Pulse</a></h3>
+              <p class="project-tagline">LLM newsletter automation API</p>
+              <p>Django REST backend that curates content per user topic, generates styled newsletters with an LLM, and schedules delivery through APScheduler and the Resend API, with separate user and superadmin capabilities.</p>
+              <p class="project-stack">Django REST Framework &middot; LLM generation &middot; APScheduler &middot; Resend API</p>
+              <p class="project-links mt-3"><a href="https://www.loom.com/share/c00678288d824f999cf4f1507232346f" class="btn btn-primary py-2 px-3" target="_blank" rel="noopener">Demo video</a>
+                <a href="https://github.com/TechMaverickHub/100x-LLM-Assignment-CreatorPulse" class="btn btn-white btn-outline-white py-2 px-3" target="_blank" rel="noopener">Code</a></p>
             </div>
           </div>
         </div>
-
         <div class="col-md-4 d-flex ftco-animate">
           <div class="blog-entry">
-            <a href="https://github.com/TechMaverickHub/100x-LLM-Assignment-CreatorPulse" class="block-20 zoom-effect"
-              style="background-image: url('images/newspaper1.jpg');">
+            <a href="https://github.com/TechMaverickHub/100x-Hackathon-Backend" class="block-20 zoom-effect" style="background-image: url('images/resume_logo.jpg');"
+              target="_blank" rel="noopener" aria-label="PortfolioAI on GitHub">
               <span class="link-logo">&#128279;</span>
-              <span class="project-name">Creator Pulse</span>
             </a>
-            <div class="text mt-3 float-right d-block">
-              <h3 class="heading"><a href="https://github.com/TechMaverickHub/100x-LLM-Assignment-CreatorPulse"></a>
-              </h3>
-              <p>An AI-powered newsletter automation system built with Django REST Framework. It curates personalized
-                content, generates styled newsletters, and schedules automated email delivery with Resend API and
-                APScheduler.It helps creators and platforms deliver consistently relevant newsletters with minimal manual effort.</p>
-              <p class="mt-3"><a href="https://www.loom.com/share/c00678288d824f999cf4f1507232346f" class="btn btn-primary py-2 px-3" target="_blank">🎥 Watch Demo Video</a></p>
-            </div>
-          </div>
-        </div>
-
-        
-      </div>
-
-      <div class="row d-flex">
-        <div class="col-md-4 d-flex ftco-animate">
-          <div class="blog-entry justify-content-end">
-            <a href="https://github.com/TechMaverickHub/100x-midcapstone-personalized-lora-perfume"
-              class="block-20 zoom-effect" style="background-image: url('images/lora_icon.png');">
-              <span class="link-logo">&#128279;</span>
-              <span class="project-name">Personalized LoRA Perfume Creative Generation</span>
-            </a>
-            <div class="text mt-3 float-right d-block">
-              <h3 class="heading"><a
-                  href="https://github.com/TechMaverickHub/100x-midcapstone-personalized-lora-perfume"></a></h3>
-              <p>A generative AI project using customized LoRA and diffusion models to create personalized perfume ads
-                and lifelike product creatives from user images.
-              </p>
-              <p class="mt-3"><a href="https://www.loom.com/share/bf8b2495ffe04a10a2b8b6aba3bad63c" class="btn btn-primary py-2 px-3" target="_blank">🎥 Watch Demo Video</a></p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4 d-flex ftco-animate">
-          <div class="blog-entry justify-content-end">
-            <a href="https://github.com/TechMaverickHub/credit-risk-predictor-streamlitt" class="block-20 zoom-effect"
-              style="background-image: url('images/credit_icon.jpg');">
-              <span class="link-logo">&#128279;</span>
-              <span class="project-name">Credit Risk Predictor</span>
-            </a>
-            <div class="text mt-3 float-right d-block">
-              <h3 class="heading"><a href="https://github.com/TechMaverickHub/credit-risk-predictor-streamlit"></a></h3>
-              <p>Production-ready Streamlit app to predict credit risk using an XGBoost model and a deterministic
-                sklearn preprocessing pipeline.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4 d-flex ftco-animate">
-          <div class="blog-entry justify-content-end">
-            <a href="https://github.com/TechMaverickHub/customer-churn-prediction-ann" class="block-20 zoom-effect"
-              style="background-image: url('images/customer_churn_icon.png');">
-              <span class="link-logo">&#128279;</span>
-              <span class="project-name">Bank Customer Churn Prediction using Simple ANN</span>
-            </a>
-            <div class="text mt-3 float-right d-block">
-              <h3 class="heading"><a href="https://github.com/TechMaverickHub/customer-churn-prediction-ann"></a></h3>
-              <p>A Keras/TensorFlow-based neural network that predicts bank customer churn using demographic and account
-                data, with 81% accuracy.</p>
+            <div class="text mt-3 d-block">
+              <h3 class="heading"><a href="https://github.com/TechMaverickHub/100x-Hackathon-Backend" target="_blank" rel="noopener">PortfolioAI</a></h3>
+              <p class="project-tagline">Career-readiness platform (hackathon build)</p>
+              <p>Django REST platform that generates portfolios, ATS-ready resumes and tailored cover letters, with AI mock interviews, skill-gap analysis and job alerts. Built during the 100x GenAI Cohort hackathon.</p>
+              <p class="project-stack">Django REST Framework &middot; LLM APIs &middot; PostgreSQL</p>
+              <p class="project-links mt-3"><a href="https://www.loom.com/share/41b485f30d2e404f9ce38066c6bb77c8" class="btn btn-primary py-2 px-3" target="_blank" rel="noopener">Demo video</a>
+                <a href="https://github.com/TechMaverickHub/100x-Hackathon-Backend" class="btn btn-white btn-outline-white py-2 px-3" target="_blank" rel="noopener">Code</a></p>
             </div>
           </div>
         </div>
       </div>
 
-
-
+      <div class="row d-flex">
+        <div class="col-md-4 d-flex ftco-animate">
+          <div class="blog-entry">
+            <a href="https://github.com/TechMaverickHub/100x-midcapstone-personalized-lora-perfume" class="block-20 zoom-effect" style="background-image: url('images/lora_icon.png');"
+              target="_blank" rel="noopener" aria-label="Personalized LoRA Ad Creatives on GitHub">
+              <span class="link-logo">&#128279;</span>
+            </a>
+            <div class="text mt-3 d-block">
+              <h3 class="heading"><a href="https://github.com/TechMaverickHub/100x-midcapstone-personalized-lora-perfume" target="_blank" rel="noopener">Personalized LoRA Ad Creatives</a></h3>
+              <p class="project-tagline">Diffusion fine-tuning</p>
+              <p>Fine-tuned LoRA adapters on diffusion models to generate personalized perfume ads and product creatives from user images.</p>
+              <p class="project-stack">Diffusion models &middot; LoRA</p>
+              <p class="project-links mt-3"><a href="https://www.loom.com/share/bf8b2495ffe04a10a2b8b6aba3bad63c" class="btn btn-primary py-2 px-3" target="_blank" rel="noopener">Demo video</a>
+                <a href="https://github.com/TechMaverickHub/100x-midcapstone-personalized-lora-perfume" class="btn btn-white btn-outline-white py-2 px-3" target="_blank" rel="noopener">Code</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 d-flex ftco-animate">
+          <div class="blog-entry">
+            <a href="https://github.com/TechMaverickHub/credit-risk-predictor-streamlit" class="block-20 zoom-effect" style="background-image: url('images/credit_icon.jpg');"
+              target="_blank" rel="noopener" aria-label="Credit Risk Predictor on GitHub">
+              <span class="link-logo">&#128279;</span>
+            </a>
+            <div class="text mt-3 d-block">
+              <h3 class="heading"><a href="https://github.com/TechMaverickHub/credit-risk-predictor-streamlit" target="_blank" rel="noopener">Credit Risk Predictor</a></h3>
+              <p class="project-tagline">Classical ML, served as an app</p>
+              <p>Streamlit app serving an XGBoost credit-risk model behind a deterministic scikit-learn preprocessing pipeline.</p>
+              <p class="project-stack">XGBoost &middot; scikit-learn &middot; Streamlit</p>
+              <p class="project-links mt-3">
+                <a href="https://github.com/TechMaverickHub/credit-risk-predictor-streamlit" class="btn btn-white btn-outline-white py-2 px-3" target="_blank" rel="noopener">Code</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 d-flex ftco-animate">
+          <div class="blog-entry">
+            <a href="https://github.com/TechMaverickHub/customer-churn-prediction-ann" class="block-20 zoom-effect" style="background-image: url('images/customer_churn_icon.png');"
+              target="_blank" rel="noopener" aria-label="Bank Customer Churn Prediction on GitHub">
+              <span class="link-logo">&#128279;</span>
+            </a>
+            <div class="text mt-3 d-block">
+              <h3 class="heading"><a href="https://github.com/TechMaverickHub/customer-churn-prediction-ann" target="_blank" rel="noopener">Bank Customer Churn Prediction</a></h3>
+              <p class="project-tagline">Neural network classifier</p>
+              <p>Keras/TensorFlow ANN that predicts bank customer churn from demographic and account data (81% accuracy).</p>
+              <p class="project-stack">TensorFlow / Keras &middot; pandas</p>
+              <p class="project-links mt-3">
+                <a href="https://github.com/TechMaverickHub/customer-churn-prediction-ann" class="btn btn-white btn-outline-white py-2 px-3" target="_blank" rel="noopener">Code</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
 
       <br>
 
@@ -680,7 +623,7 @@
         <div class="col-md-7 heading-section text-center ftco-animate">
           <h1 class="big big-2">Current Work</h1>
           <h2 class="mb-4">Projects I'm Working On</h2>
-          <p>Here are the exciting projects I'm currently developing and building.</p>
+          <p>Work in progress. Code is public; write-ups follow when each ships.</p>
         </div>
       </div>
 
@@ -693,13 +636,10 @@
             </a>
             <div class="text mt-3 float-right d-block">
               <h3 class="heading"><a href="https://github.com/TechMaverickHub/TalentScreener-AI-backend">Talent AI</a></h3>
-              <p class="mb-3"><strong>AI Powered Recruitment Screening System</strong></p>
-              <p>Build an AI Recruitment Screening that automates the early stages of hiring by:</p>
-              <p class="mt-3"><strong>Features:</strong></p>
-              <ul class="mt-3" style="padding-left: 20px;">
-                <li>Parsing resumes, extracting key attributes (skills, experience, availability), and matching them against role criteria using semantic similarity via embeddings.</li>
-                <li>Scoring and ranking applicants in real-time and surfacing the most relevant candidates to recruiters.</li>
-              </ul>
+              <p class="project-tagline">In progress &middot; AI recruitment screening</p>
+              <p>Backend that parses resumes, extracts skills, experience and availability, and ranks candidates
+                against role criteria using embedding similarity, with conversational screening Q&amp;A for recruiters.</p>
+              <p class="project-stack">FastAPI &middot; LangChain &middot; pgvector &middot; Streamlit</p>
             </div>
           </div>
         </div>
@@ -738,7 +678,7 @@
         <div class="col-md-7 ftco-animate text-center">
           <h2>More projects on<span> Github </span> </h2>
           <div class="heading">
-            <h4> I love to solve business problems &amp; uncover hidden data stories </h4>
+            <h4>Source code, READMEs and setup instructions for every project are on GitHub.</h4>
             <br>
             <p><a href="https://github.com/TechMaverickHub" class="btn btn-primary py-3 px-5">GitHub</a></p>
           </div>
@@ -756,7 +696,7 @@
         <div class="col-md-7 heading-section text-center ftco-animate">
           <h1 class="big big-2">Contact</h1>
           <h2 class="mb-4">Contact Me</h2>
-          <p>Below are the details to reach out to me!</p>
+          <p>Hiring for an AI Engineer, LLM Engineer or AI-focused backend role? Email is the fastest way to reach me. My resume is one click below.</p>
         </div>
       </div>
 
@@ -773,19 +713,19 @@
         <div class="col-md-6 col-lg-3 d-flex ftco-animate">
           <div class="align-self-stretch box p-4 text-center">
             <div class="icon d-flex align-items-center justify-content-center">
-              <a href="tel://0101010101"><span class="icon-phone2"></span></a>
+              <a href="tel:+919354571109" aria-label="Call"><span class="icon-phone2"></span></a>
             </div>
             <h3 class="mb-4">Contact Number</h3>
-            <p><a href="tel://0101010101"> +91 9354571109</a></p>
+            <p><a href="tel:+919354571109">+91 9354571109</a></p>
           </div>
         </div>
         <div class="col-md-6 col-lg-3 d-flex ftco-animate">
           <div class="align-self-stretch box p-4 text-center">
             <div class="icon d-flex align-items-center justify-content-center">
-              <a href="mailto:info@yoursite.com"><span class="icon-paper-plane"></span></a>
+              <a href="mailto:abhiroop1998.dev@gmail.com" aria-label="Email"><span class="icon-paper-plane"></span></a>
             </div>
             <h3 class="mb-4">Email Address</h3>
-            <p><a href="mailto:info@yoursite.com">abhiroop1998.dev@gmail.com</a></p>
+            <p><a href="mailto:abhiroop1998.dev@gmail.com">abhiroop1998.dev@gmail.com</a></p>
           </div>
         </div>
         <div class="col-md-6 col-lg-3 d-flex ftco-animate">
@@ -794,8 +734,8 @@
               <a href="#" data-resume-link><span class="icon-globe"></span></a>
 
             </div>
-            <h3 class="mb-4">Download Resume</h3>
-            <p><a href="#" data-resume-link>resumelink</a></p>
+            <h3 class="mb-4">Resume</h3>
+            <p><a href="#" data-resume-link target="_blank" rel="noopener">View resume (PDF)</a></p>
           </div>
         </div>
 
@@ -866,19 +806,6 @@
         link.href = RESUME_LINK;
       });
 
-      document.querySelectorAll('.skill-mf .progress').forEach(progress => {
-        const progressBar = progress.querySelector('.progress-bar');
-        const progressValue = progress.getAttribute('data-progress');
-        const duration = progress.getAttribute('data-duration');
-
-        // Set the animation duration and keyframes
-        progressBar.style.animation = `slide ${duration} ease-out`;
-
-        // Use setTimeout to allow the animation property to apply before setting width
-        setTimeout(() => {
-          progressBar.style.width = `${progressValue}%`;
-        }, 10); // Small delay to ensure the animation property is applied first
-      });
     });
 
   </script>
